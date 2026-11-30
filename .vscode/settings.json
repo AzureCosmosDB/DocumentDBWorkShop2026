@@ -1,5 +1,14 @@
 {
   "python.defaultInterpreterPath": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
   "jupyter.notebookFileRoot": "${workspaceFolder}",
-  "dotnet.defaultSolution": ""
+  "dotnet.defaultSolution": "",
+  "chat.agentSkillsLocations": {
+    ".agents/skills": true,
+    ".github/skills": true,
+    ".claude/skills": true,
+    "~/.agents/skills": true,
+    "~/.copilot/skills": true,
+    "~/.claude/skills": true,
+    "~/.vscode/extensions/synapsevscode.synapse-1.28.0/copilot/skills": true
+  }
 }

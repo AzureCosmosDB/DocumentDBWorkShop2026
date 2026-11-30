@@ -716,24 +716,31 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\mansha\\.nuget\\packages\\": {}
+    "C:\\Users\\garyhope\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\mansha\\Documents\\DocumentDBWorkShop2026.worktrees\\csharp-labs-error-fix-guide\\4-Search\\before\\csharp\\DocumentDbSearch.csproj",
+      "projectUniqueName": "C:\\Data\\DocumentDBWorkshop2026\\4-Search\\before\\csharp\\DocumentDbSearch.csproj",
       "projectName": "DocumentDbSearch",
-      "projectPath": "C:\\Users\\mansha\\Documents\\DocumentDBWorkShop2026.worktrees\\csharp-labs-error-fix-guide\\4-Search\\before\\csharp\\DocumentDbSearch.csproj",
-      "packagesPath": "C:\\Users\\mansha\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\mansha\\Documents\\DocumentDBWorkShop2026.worktrees\\csharp-labs-error-fix-guide\\4-Search\\before\\csharp\\obj\\",
+      "projectPath": "C:\\Data\\DocumentDBWorkshop2026\\4-Search\\before\\csharp\\DocumentDbSearch.csproj",
+      "packagesPath": "C:\\Users\\garyhope\\.nuget\\packages\\",
+      "outputPath": "C:\\Data\\DocumentDBWorkshop2026\\4-Search\\before\\csharp\\obj\\",
       "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
       "configFilePaths": [
-        "C:\\Users\\mansha\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\garyhope\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
         "net10.0"
       ],
       "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
         "https://packagefeedproxy.microsoft.io/nuget/v3/index.json": {}
       },
       "frameworks": {
@@ -753,7 +760,7 @@
         "auditLevel": "low",
         "auditMode": "all"
       },
-      "SdkAnalysisLevel": "10.0.400"
+      "SdkAnalysisLevel": "11.0.100"
     },
     "frameworks": {
       "net10.0": {
@@ -785,7 +792,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",

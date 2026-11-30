@@ -18,6 +18,8 @@
 	Selects a specific Azure OpenAI account.
 .PARAMETER EmbeddingDeploymentName
 	Selects an embedding deployment. Defaults to textembedding3small.
+.PARAMETER ChatDeploymentName
+	Selects a chat (GPT) deployment. Defaults to gpt5mini.
 .PARAMETER SessionOnly
 	Sets variables only in the current PowerShell process.
 .EXAMPLE
@@ -45,6 +47,10 @@ param(
 	[Parameter(Mandatory = $false)]
 	[ValidateNotNullOrEmpty()]
 	[string]$EmbeddingDeploymentName = 'textembedding3small',
+
+	[Parameter(Mandatory = $false)]
+	[ValidateNotNullOrEmpty()]
+	[string]$ChatDeploymentName = 'gpt5mini',
 
 	[Parameter(Mandatory = $false)]
 	[switch]$SessionOnly
@@ -203,6 +209,14 @@ if ($MyInvocation.InvocationName -ne '.') {
 			-Name $EmbeddingDeploymentName `
 			-ResourceLabel 'Azure OpenAI embedding deployment'
 
+		$ChatDeployments = @(
+			$Deployments | Where-Object { $_.properties.model.name -like 'gpt*' }
+		)
+		$ChatDeployment = Select-SingleResource `
+			-Resource $ChatDeployments `
+			-Name $ChatDeploymentName `
+			-ResourceLabel 'Azure OpenAI chat deployment'
+
 		$DocumentDbConnectionUri = "mongodb+srv://$($DocumentDb.Name).global.mongocluster.cosmos.azure.com/"
 
 		$Variables = [ordered]@{
@@ -210,6 +224,7 @@ if ($MyInvocation.InvocationName -ne '.') {
 			DOCUMENTDB_CONNECTION_URI        = $DocumentDbConnectionUri
 			AZURE_OPENAI_ENDPOINT             = $OpenAiEndpoint.TrimEnd('/')
 			AZURE_OPENAI_EMBEDDING_DEPLOYMENT = $EmbeddingDeployment.Name
+			AZURE_OPENAI_CHAT_DEPLOYMENT      = $ChatDeployment.Name
 		}
 
 		foreach ($Entry in $Variables.GetEnumerator()) {

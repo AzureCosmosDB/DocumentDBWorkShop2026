@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DocumentDbRag")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6ea361306941ecae2f88c50dfe217644289d2bac")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d07cfab237fac2a6f9eed45a790623c68b22b982")]
 [assembly: System.Reflection.AssemblyProductAttribute("DocumentDbRag")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DocumentDbRag")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
